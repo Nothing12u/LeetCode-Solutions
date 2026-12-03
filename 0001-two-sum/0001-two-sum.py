@@ -4,6 +4,7 @@ class Solution:
         for i in range(len(nums)):
             x=target-nums[i]
             if x in s:
-                return [s[x],i]
+                return s[x],i
             s[nums[i]]=i
+       
         
