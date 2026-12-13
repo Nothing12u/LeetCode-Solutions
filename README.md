@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Nothing12u/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Nothing12u/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Nothing12u/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/Nothing12u/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2409-count-days-spent-together](https://github.com/Nothing12u/LeetCode-Solutions/tree/master/2409-count-days-spent-together) |
 ## Sliding Window
 |  |
