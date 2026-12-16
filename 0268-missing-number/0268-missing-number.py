@@ -13,7 +13,14 @@ class Solution:
         #     for i in range(l,m+1):
         #         if i not in nums:
         #             return i
-        p=set(nums)
-        for i in range(len(nums)+1):
-            if i not in p:
-                return i
+
+
+        # p=set(nums)
+        # for i in range(len(nums)+1):
+        #     if i not in p:
+        #         return i
+
+        r=len(nums)
+        for i,v in enumerate(nums):
+            r^=i^v
+        return r
